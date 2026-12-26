@@ -28,3 +28,9 @@ data/cleaned/
 notebooks/03_data_quality_report.ipynb
 notebooks/04_unit_economics_report.ipynb
 notebooks/05_final_business_answers.ipynb
+# Private deployment data
+deployment_data/
+# Local backup and private data-preparation scripts
+app_backup.py
+prepare_deployment_data.py
+prepare_aggregated_dashboard.py
