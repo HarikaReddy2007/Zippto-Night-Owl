@@ -1,0 +1,10 @@
+Data Quality Issue,Affected Rows,Cleaning Action
+Duplicate records,1133,Exact duplicate rows identified and removed through order-ID deduplication
+Duplicate order IDs,3702,"Kept one record per order ID, preferring app records"
+Inconsistent city names,13,Standardized 13 labels into 4 city names
+Mixed timestamp formats,102224,Converted legacy UTC timestamps to IST
+Test orders,917,Removed test orders
+Cancelled orders,8793,Excluded cancelled orders
+Refund records,10128,Deduplicated and retained separately as negative transactions
+Missing promo codes,280899,Retained because promo codes are optional
+Missing delivery times,18921,No missing values among delivered orders

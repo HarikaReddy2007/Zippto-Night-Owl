@@ -1,0 +1,13 @@
+Question,Answer,Supporting Query,Business Insight
+Q1. Total delivered orders,"316,981 delivered orders",Count rows in cleaned_delivered.csv,Total valid delivered orders across the 16-week dataset.
+Q2. Net GMV by city since launch,"Bengaluru: Rs. 32,123,771.74; Mumbai: Rs. 29,164,027.49; Gurugram: Rs. 17,017,372.66; Hyderabad: Rs. 16,815,852.52",Group since-launch delivered orders by city; subtract linked refund GMV from delivered GMV.,Bengaluru has the highest net GMV.
+Q3. Night order share,"16.89% (29,343 of 173,726 orders)","Count since-launch orders with hour between 0 and 3, divided by all since-launch orders.",Approximately one in six orders is placed during the night window.
+Q4. Night vs day AOV,Night: Rs. 475.08; Day: Rs. 575.30,Sum GMV divided by order count for each time band.,Night AOV is approximately 17.42% lower than day AOV.
+Q5. Night vs day on-time delivery,Night: 80.31%; Day: 66.58%,Count orders delivered within promised_minutes divided by orders in each time band.,Night orders have a higher on-time delivery percentage.
+Q6. Contribution margin per order,Night: -Rs. 21.52; Day: Rs. 97.17,"Calculate net revenue, subtract rider and packaging costs, and allocate night store costs across store-nights.",Night operations are loss-making after including night store costs.
+Q7. Most loss-making night city,Hyderabad: -Rs. 52.14 per night order,Group night contribution margin by city and divide by night orders.,Hyderabad has the lowest night contribution margin per order.
+Q8. Night repeat rate,"85.72% (7,687 of 8,968 customers)",Count customers with at least two night orders divided by customers with at least one night order.,Night ordering shows strong repeat behaviour.
+Q9. Night vs day refund rate,Night: 2.72%; Day: 1.81%,"Linked refunded GMV divided by delivered GMV, classified using the original order's time band.",Night refund rate is 0.91 percentage points higher.
+Q10. Duplicate order rows removed,"3,702 additional rows removed by order ID deduplication; 1,133 exact duplicate rows identified.",Count duplicated order_id values beyond the first occurrence in raw orders.,Deduplication retained one record per order ID.
+Q11. Raw UTC timestamp rows,"102,224 rows",Count raw created_at values ending in Z.,Legacy POS timestamps required conversion from UTC to IST.
+Q12. Free-delivery experiment,Control: 0.6501 night orders per assigned user; Free delivery: 0.7467; lift: +14.85%.,Count night orders per assigned user; compare groups using Welch's t-test.,"Night-order frequency increased significantly (p < 0.001), but conversion did not significantly improve (p = 0.3773)."

@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Raw and cleaned customer-level data
+data/raw/
+data/cleaned/
+
+# Temporary files
+*.log
+
+# Empty notebook placeholders
+notebooks/03_data_quality_report.ipynb
+notebooks/04_unit_economics_report.ipynb
+notebooks/05_final_business_answers.ipynb
